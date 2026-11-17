@@ -1,0 +1,30 @@
+ 
+EJERCICIO 11: CARRITO CON MEMORIA
+•  Crea catalogo.php con enlaces para elegir un producto.
+•  Envía por POST el id y la cantidad.
+•  Valida id contra el catálogo y cantidad positiva.
+•  Guarda el carrito en $_SESSION.
+•  Muestra una tabla con los artículos añadidos.
+
+
+
+EJERCICIO 12: MEJORAR EL FLUJO
+•  Despues de añadir, usa una redirección 303.
+•  Al actualizar el navegador no debe duplicarse la compra.
+•  Añade un botón Vaciar carrito que envié POST
+•  Muestra un mensaje de éxito o error en la página.
+
+
+Taller adicional · Carrito editable
+•  En carrito.php, añade un formulario para actualizar cantidades.
+•  Permite eliminar un artículo y vaciar el carrito.
+•  Valida id, cantidad y existencias antes de actualizar.
+•  Tras modificar, redirige a la vista con HTTP 303.
+•  El servidor calcula precio y total desde el catálogo.
+
+Taller · Comprueba la persistencia
+•  Añade dos productos y comprueba que sigan tras recargar.
+•  Modifica una cantidad y verifica el total.
+•  Elimina una línea y comprueba que desaparezca.
+•  Recarga tras POST: no debe ejecutar otra modificación.
+•  Abre otro navegador: ¿comparte el mismo carrito?
