@@ -1,0 +1,32 @@
+{
+    "1": {
+        "id": 1,
+        "nombre": "Auriculares",
+        "precio": 35.5,
+        "stock": 2
+    },
+    "2": {
+        "id": 2,
+        "nombre": "Teclado",
+        "precio": 42,
+        "stock": 5
+    },
+    "3": {
+        "id": 3,
+        "nombre": "Ratón",
+        "precio": 10,
+        "stock": 8
+    },
+    "4": {
+        "id": 4,
+        "nombre": "Monitor",
+        "precio": 68,
+        "stock": 2
+    },
+    "5": {
+        "id": 5,
+        "nombre": "PC",
+        "precio": 99,
+        "stock": 4
+    }
+}

@@ -10,3 +10,5 @@ $catalogo = [
 function calcularSubtotal(float $precio, int $cantidad): float {
     return $precio * $cantidad;
 }
+
+?>

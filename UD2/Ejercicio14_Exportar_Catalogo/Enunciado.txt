@@ -1,0 +1,18 @@
+Ejercicio 13 · Exportar catálogo
+•  Reutiliza tu catálogo como array de productos.
+•  Conviértelo a JSON legible.
+•  Guárdalo en datos/catalogo.json.
+•  Léelo de nuevo desde PHP.
+•  Muestra una tabla HTML a partir de los datos leídos
+
+Ejercicio 14 · Registrar pedidos
+•  Al confirmar una compra válida, crea un registro del pedido.
+•  Incluye nombre, fecha, productos e importe final.
+•  Guarda registros en JSON fuera de public/.
+•  Muestra una página de consulta de pedidos.
+•  Si faltan datos o falla el archivo, muestra un error controlado
+
+
+
+
+

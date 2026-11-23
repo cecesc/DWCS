@@ -1,0 +1,21 @@
+[
+    {
+        "nombre": "celia",
+        "fecha": "2026-11-23",
+        "productos": [
+            {
+                "nombre": "Auriculares",
+                "precio": 35.5,
+                "cantidad": 1,
+                "subtotal": 35.5
+            },
+            {
+                "nombre": "Ratón",
+                "precio": 10,
+                "cantidad": 3,
+                "subtotal": 30
+            }
+        ],
+        "importe": 65.5
+    }
+]
