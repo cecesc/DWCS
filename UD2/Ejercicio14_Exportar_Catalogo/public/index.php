@@ -11,3 +11,5 @@ require_once "../src/funciones.php";
 
 // Mostramos la vista del catálogo
 include "../src/catalogo.php";
+
+?>

@@ -17,5 +17,55 @@
             }
         ],
         "importe": 65.5
+    },
+    {
+        "nombre": "Re",
+        "fecha": "2026-11-23",
+        "productos": [
+            {
+                "nombre": "Auriculares",
+                "precio": 35.5,
+                "cantidad": 1,
+                "subtotal": 35.5
+            },
+            {
+                "nombre": "Ratón",
+                "precio": 10,
+                "cantidad": 1,
+                "subtotal": 10
+            },
+            {
+                "nombre": "PC",
+                "precio": 99,
+                "cantidad": 1,
+                "subtotal": 99
+            }
+        ],
+        "importe": 144.5
+    },
+    {
+        "nombre": "celia",
+        "fecha": "2026-11-26",
+        "productos": [
+            {
+                "nombre": "Auriculares",
+                "precio": 35.5,
+                "cantidad": 1,
+                "subtotal": 35.5
+            },
+            {
+                "nombre": "Teclado",
+                "precio": 42,
+                "cantidad": 1,
+                "subtotal": 42
+            },
+            {
+                "nombre": "Ratón",
+                "precio": 10,
+                "cantidad": 1,
+                "subtotal": 10
+            }
+        ],
+        "importe": 87.5
     }
 ]

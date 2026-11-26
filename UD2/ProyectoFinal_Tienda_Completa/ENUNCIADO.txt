@@ -1,0 +1,53 @@
+•  Catálogo de al menos 6 productos como array asociativo de arrays.
+•  Página para listar, filtrar y ver detalles de productos.
+•  Formulario para añadir cantidades al carrito.
+•  Carrito almacenado en sesión.
+•  Confirmación del pedido y persistencia JSON
+
+
+Requisitos funcionales
+•  Validar id, cantidad, stock y opciones de entrega.
+•  Calcular importes y aplicar el descuento según reglas.
+•  Mostrar importes con dos decimales.
+•  No interpretar HTML escrito en campos de texto.
+•  Permitir vaciar carrito y seguir navegando.
+•  Gestionar errores sin perder toda la página
+
+
+Casos de prueba que deben pasar
+•  Producto inexistente → rechazo y mensaje comprensible.
+•  Cantidad 0 o negativa → no se añade.
+•  Cantidad superior al stock → no se añade.
+•  Filtro vacío → catálogo completo.
+•  Nombre con < y & → texto visible, nunca HTML ejecutado.
+•  Recarga tras POST → no duplica pedido por accidente.
+
+
+Errores a evitar
+•  Repetir la validación en varias páginas sin funciones.
+•  Confiar en un precio enviado desde el navegador.
+•  Escribir directamente un JSON dentro de public/.
+•  Mostrar errores del servidor con datos internos.
+•  Olvidar session_start() antes de usar $_SESSION.
+•  Mezclar el resultado formateado con operaciones numéricas.
+
+
+Taller final · Acaba y endurece la tienda
+•  Comprueba los flujos normales y los errores del catálogo.
+•  Asegúrate de no confiar en datos modificados de formularios.
+•  Revisa conservación del carrito y validación de stock.
+•  Comprueba los errores de acceso al fichero JSON.
+•  Anota una mejora pendiente y el problema que resuelve
+
+
+Anexo: funciones que conviene tener a mano
+•  Arrays: count, in_array, array_keys, array_values, sort, asort, array_unique.
+•  Cadenas: trim, strlen, str_contains, htmlspecialchars.
+•  Números: round, number_format.
+•  Validación: filter_input, isset, is_array.
+•  Persistencia: json_encode, json_decode, file_get_contents, file_put_contents.
+•  Sesiones y HTTP: session_start, header, exit
+
+
+
+uno tiene que ser el mini teclado y otro una mezcla de spinnercon poppitss
