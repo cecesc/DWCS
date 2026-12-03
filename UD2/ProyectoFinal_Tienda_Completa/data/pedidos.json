@@ -1,0 +1,79 @@
+[
+    {
+        "fecha": "2026-12-03",
+        "cliente": "a",
+        "entrega": "normal",
+        "pago": "tarjeta",
+        "regalo": false,
+        "productos": [
+            {
+                "id": 1,
+                "nombre": "Mini Teclado",
+                "precio": 8.99,
+                "cantidad": 7,
+                "subtotal": 62.93
+            },
+            {
+                "id": 4,
+                "nombre": "Bola Antiestrés",
+                "precio": 2.99,
+                "cantidad": 4,
+                "subtotal": 11.96
+            },
+            {
+                "id": 6,
+                "nombre": "Tangle Toy",
+                "precio": 4.25,
+                "cantidad": 6,
+                "subtotal": 25.5
+            }
+        ],
+        "subtotal": 100.39,
+        "descuento": 10.04,
+        "envio": 3,
+        "coste_regalo": 0,
+        "total": 93.35
+    },
+    {
+        "fecha": "2026-12-03",
+        "cliente": "Rebecca",
+        "entrega": "urgente",
+        "pago": "tarjeta",
+        "regalo": true,
+        "productos": [
+            {
+                "id": 1,
+                "nombre": "Mini Teclado",
+                "precio": 8.99,
+                "cantidad": 1,
+                "subtotal": 8.99
+            }
+        ],
+        "subtotal": 8.99,
+        "descuento": 0,
+        "envio": 7,
+        "coste_regalo": 2,
+        "total": 17.99
+    },
+    {
+        "fecha": "2026-12-03",
+        "cliente": "Juan",
+        "entrega": "normal",
+        "pago": "tarjeta",
+        "regalo": true,
+        "productos": [
+            {
+                "id": 3,
+                "nombre": "Fidget Cube",
+                "precio": 7.5,
+                "cantidad": 4,
+                "subtotal": 30
+            }
+        ],
+        "subtotal": 30,
+        "descuento": 0,
+        "envio": 3,
+        "coste_regalo": 2,
+        "total": 35
+    }
+]
