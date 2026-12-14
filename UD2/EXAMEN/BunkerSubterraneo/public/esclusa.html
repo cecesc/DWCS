@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Esclusas · Búnker Aegis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #1a202c;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 6px;
+            border-top: 4px solid #2b6cb0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 1.4rem;
+            color: #2b6cb0;
+            margin-top: 0;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #cbd5e0;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #2b6cb0;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #2c5282;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Control de Acceso · Esclusa Principal</h1>
+    <p>Introduce tus credenciales para solicitar autorización de entrada al sector.</p>
+
+    <!-- El atributo novalidate permite probar fácilmente los errores de validación en PHP -->
+    <form action="ejercicio1.php" method="POST">
+        <div class="form-group">
+            <label for="identificador">Identificador del personal:</label>
+            <input type="text" id="identificador" name="identificador" placeholder="Ej. Dra. Vance">
+        </div>
+
+        <div class="form-group">
+            <label for="nivel_seguridad">Nivel de seguridad (1 a 4):</label>
+            <input type="number" id="nivel_seguridad" name="nivel_seguridad" min="1" max="4" value="1">
+        </div>
+
+        <div class="form-group">
+            <label for="sector">Sector de destino:</label>
+            <select id="sector" name="sector">
+                <option value="">-- Selecciona un sector --</option>
+                <option value="mandos">Centro de Mandos</option>
+                <option value="energia">Núcleo de Energía</option>
+                <option value="botanica">Cúpula Botánica</option>
+                <option value="enfermeria">Enfermería</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="dias_aislamiento">Días previos de aislamiento:</label>
+            <input type="number" id="dias_aislamiento" name="dias_aislamiento" min="0" value="0">
+        </div>
+
+        <button type="submit">Solicitar acceso a esclusa</button>
+    </form>
+</div>
+
+</body>
+</html>
